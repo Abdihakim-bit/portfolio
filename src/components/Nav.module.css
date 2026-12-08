@@ -24,6 +24,16 @@
   cursor: pointer;
   transition: opacity 0.2s;
   z-index: 101;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandLogo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 4px;
 }
 
 .brandLink:hover {
@@ -58,7 +68,7 @@
   border: none;
   cursor: pointer;
   padding: 4px;
-  display: flex;
+  display: none;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -112,17 +122,13 @@
   color: var(--accent);
 }
 
-.hamburgerBtn {
-  display: none !important;
-}
-
 @media (max-width: 600px) {
   .desktopLinks {
     display: none !important;
   }
 
   .hamburgerBtn {
-    display: flex !important;
+    display: flex;
   }
 }
 

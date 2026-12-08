@@ -28,6 +28,7 @@ export default function Nav({ name }) {
       <nav className={`${styles.navbar} ${scrolled || menuOpen ? styles.navbarScrolledOrOpen : ''}`}>
 
         <a href="#" onClick={handleLinkClick} className={styles.brandLink}>
+          <img src="/apple-touch-icon.png" alt="Logo" className={styles.brandLogo} />
           <span className={styles.brandText}>
             {name.replace(' ', '.')}
           </span>
